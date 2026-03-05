@@ -1,0 +1,1 @@
+source "drivers/usb/typec/fusb302_ext/Platform_Linux/Kconfig"

@@ -1,0 +1,10 @@
+menuconfig KERNEL_SAR
+        tristate "sar"
+        help
+          Say Y here, and a list of supported sar will be displayed.
+          This option doesn't affect the kernel.
+
+          If unsure, say Y.
+if KERNEL_SAR
+source "drivers/input/sar/sx937x/Kconfig"
+endif

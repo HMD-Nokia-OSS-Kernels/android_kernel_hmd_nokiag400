@@ -1,0 +1,40 @@
+[abi_symbol_list]
+  class_remove_file_ns
+  class_create_file_ns
+  filp_close
+  filp_open
+  devm_gpio_free
+  devm_pwm_get
+  i2c_unregister_device
+
+  power_supply_unregister
+  power_supply_register
+  i2c_smbus_write_word_data
+  i2c_smbus_read_word_data
+  typec_partner_set_identity
+  device_set_of_node_from_dev
+  wakeup_source_add
+  wakeup_source_remove
+  alarm_start
+  alarm_try_to_cancel
+  kernel_power_off
+
+  wake_up_process
+  kmem_cache_alloc_trace
+  kmalloc_caches
+  iio_channel_get
+  iio_read_channel_processed
+  __pm_stay_awake
+  devm_regulator_get
+  regulator_is_enabled
+  regulator_disable
+  regulator_enable
+  wakeup_source_register
+  __pm_relax
+  kernel_read
+  strcat
+  spi_unregister_device
+  kernel_write
+  hrtimer_try_to_cancel
+  simple_strtol
+  vfs_statx

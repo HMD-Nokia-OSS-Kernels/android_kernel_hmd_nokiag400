@@ -1,0 +1,15 @@
+#
+# cdfinger fingerprint driver configuration
+#
+	  
+config FPS_FOCALTECH
+	tristate "focaltech fingerprint driver support"
+	select focaltech_fp
+	help
+	  This support focaltech fingerprint drivers.
+config HQ_NON_GKI
+        bool "hq gki config"
+        help
+          Say N here if you do need build gki
+          If unsure, say Y
+

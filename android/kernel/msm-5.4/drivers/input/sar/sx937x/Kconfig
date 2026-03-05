@@ -1,0 +1,10 @@
+config SAR_SX937X_SUPPORT
+        tristate "sar sensor sx937x"
+        help
+          Say Y here if you have Focaltech touch panel.
+          If unsure, say N.
+config HQ_NON_GKI
+        bool "hq gki config"
+        help
+          Say N here if you do need build gki
+          If unsure, say Y

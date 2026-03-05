@@ -1,0 +1,17 @@
+config HQHARDWARE_INFO
+  tristate CONFIG_HQHARDWARE_INFO
+  default n
+  help
+    CONFIG_HQHARDWARE_INFO
+
+# huaqin added by zhouqiquan for qn6170 at 20220209 start
+config HQ_SIM_TRAY_CHECK
+        bool "check sim stry status"
+        default y
+        help
+          this will create a node to show sim tray status.
+
+          If unsure, say N.
+# huaqin added by zhouqiquan for qn6170 at 20220209 end
+
+

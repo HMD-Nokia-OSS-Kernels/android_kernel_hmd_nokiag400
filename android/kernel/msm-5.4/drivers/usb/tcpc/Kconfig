@@ -1,0 +1,129 @@
+#
+# TypeC Port Controller Device Configuration
+#
+
+# config TCPC_CLASS_GKI
+# 	tristate "TypeC Port Controller Device Class GKI"
+# 	help
+# 	  Say Y to enable
+# 	  Typec Port
+# 	  Controller Device
+# 	  Class
+
+config TCPC_CLASS
+	bool "TypeC Port Controller Device Class"
+	depends on USB_POWER_DELIVERY_GKI
+	default y
+	help
+	  Say Y to enable
+	  Typec Port
+	  Controller Device
+	  Class
+
+config USB_POWER_DELIVERY_GKI
+	tristate "Support USB power delivery Function GKI"
+	# depends on USB_POWER_DELIVERY_GKI
+	default n
+	help
+	  Say Y to enable
+	  USB
+	  Power Delivery
+	  support
+
+config USB_POWER_DELIVERY
+	bool "Support USB power delivery Function"
+	depends on USB_POWER_DELIVERY_GKI
+	default y
+	help
+	  Say Y to enable
+	  USB
+	  Power Delivery
+	  support
+
+config TCPC_RT1711H
+	tristate "Richtek RT1711H TypeC port Controller Driver"
+	depends on USB_POWER_DELIVERY_GKI
+	default n
+	help
+	  Say Y to enable
+	  Richtek RT1711H
+	  TypeC port Controller
+	  Driver
+
+config USB_PD_VBUS_STABLE_TOUT
+	int "PD VBUS Stable Timeout"
+	depends on USB_POWER_DELIVERY_GKI
+	range 0 1000                       # >= 0,  <= 1000
+	default 125
+	help
+	  Setup a timeout value (ms)
+	  for
+	  VBUS change
+	  stable
+
+config PD_DBG_INFO
+	bool "PD debug information"
+	depends on USB_POWER_DELIVERY_GKI
+	default y
+	help
+	  Say Y to enable PD debug
+	  information
+	  Say N to disable
+
+config PD_DBG_INFO_GKI
+	tristate "PD debug information"
+	depends on USB_POWER_DELIVERY_GKI
+	default n
+	help
+	  Say Y to enable PD debug
+	  information
+	  Say N to disable
+
+config RT_REGMAP
+        bool "regmap"
+        default n
+        help
+        | Say Y to enable RT_REGMAP
+        | information
+        | Say N to disable
+
+config RT_REMAP_GKI
+        tristate "remap gki"
+		depends on USB_POWER_DELIVERY_GKI
+        default n
+        help
+        | Say Y to enable RT_REMAP_GKI
+        | information
+        | Say N to disable
+
+config TCPC_CORE_GKI
+        tristate "tcpc core gki"
+		depends on USB_POWER_DELIVERY_GKI
+        default n
+        help
+        | Say Y to enable TCPC_CORE_GKI
+        | information
+        | Say N to disable
+
+config RT_PD_MANAGER_GKI
+       tristate "rt_pd_manager gki"
+	   depends on USB_POWER_DELIVERY_GKI
+       default n
+       help
+       | Say Y to enable RT_PD_MANAGER_GKI
+       | information
+       | Say N to disable
+
+config DUAL_ROLE_USB_INTF
+        bool "dual_role_usb_intf"
+        default n
+        help
+        | Say Y to enable DUAL_ROLE_USB_INTF
+        | information
+        | Say N to disable
+
+config HQ_NON_GKI
+        bool "hq gki config"
+        help
+          Say N here if you do need build gki
+          If unsure, say Y

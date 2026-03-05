@@ -1,0 +1,11 @@
+config TYPEC_FUSB302_GKI
+        tristate "TYPEC_FUSB302 driver"
+        depends on I2C
+        help
+          Say Y or M here if your system has fusb302 ic controller.
+
+config CLASS_DUAL_ROLE_GKI
+        tristate "CONFIG_CLASS_DUAL_ROLE driver"
+        depends on TYPEC_FUSB302_GKI
+        help
+          Say Y or M here if your system has fusb302 ic controller.
